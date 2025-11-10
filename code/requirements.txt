@@ -1,0 +1,7 @@
+numpy>=1.26
+pandas>=2.2
+matplotlib>=3.8
+scikit-learn>=1.4
+tensorflow-cpu>=2.16
+spidev>=3.6          # Raspberry Pi only
+adafruit-circuitpython-dht>=4.0
