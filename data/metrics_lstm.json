@@ -1,0 +1,12 @@
+{
+  "model": "LSTM (48-step window, 32 units, 12 h recursive rollout)",
+  "epochs_run": 93,
+  "one_step_rmse_pct": 0.38507788715739444,
+  "one_step_r2": 0.9749119281768799,
+  "rollout_rmse_pct": 1.6518020428045883,
+  "rollout_mae_pct": 1.3821333675504992,
+  "delta_bias_correction": 0.000670265406370163,
+  "n_train": 134,
+  "n_test": 58,
+  "n_origins": 17
+}
